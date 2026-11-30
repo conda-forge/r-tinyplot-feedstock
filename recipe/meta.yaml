@@ -1,4 +1,4 @@
-{% set version = "0.8.0" %}
+{% set version = "0.8.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/tinyplot_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/tinyplot/tinyplot_{{ version }}.tar.gz
-  sha256: f2f4c2a5dfd7a2ac50700cf9be114e506d3a9729b709a275d81d7add3e03573d
+  sha256: c77235f244f2431d63cfc744135d8c0eeb82aa8859989fcd31c920932c327545
 
 build:
   number: 0
