@@ -3,7 +3,7 @@
 
 package:
   name: r-tinyplot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c77235f244f2431d63cfc744135d8c0eeb82aa8859989fcd31c920932c327545
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
